@@ -159,7 +159,7 @@ export default function OurServices() {
         </div>
 
         {/* Description */}
-        <p className={`text-[#B7B7B7] text-[16px] text-center font-inter leading-relaxed max-w-[400px] mx-auto mb-8 ${visible4 ? "animate-slideInTogether" : "opacity-0"}`}>
+        <p className={`text-[#B7B7B7] text-[16px] text-center font-inter leading-relaxed max-w-[400px] mx-auto mb-6 ${visible4 ? "animate-slideInTogether" : "opacity-0"}`}>
           Crafting refined interiors through careful selection of
           materials, lighting, and spatial harmony.
         </p>
@@ -287,10 +287,10 @@ export default function OurServices() {
       {/* Commercial */}
       <section ref={sectionRef2} className="bg-black px-[var(--page-gutter)] py-20">
         {/* Header Row */}
-        <div className="project-section-heading flex items-start justify-between mb-8">
+        <div className="project-section-heading flex items-end justify-between gap-6 mb-8">
           {/* Left: Title + Description */}
           <div className={`max-w-xl ${visible2 ? "animate-fadeLeft" : "opacity-0"}`}>
-            <h2 className="text-white text-[28px] font-medium font-inter mb-2">
+            <h2 className="text-white text-[28px] font-medium font-inter mb-6">
               Commercial Architecture and Interiors 
             </h2>
             <p className="text-[#B7B7B7] text-[16px] font-inter leading-relaxed">
@@ -330,10 +330,10 @@ export default function OurServices() {
         style={{ fontFamily: "'Inter', sans-serif", paddingInline: "var(--page-gutter)" }}
       >
         {/* Top row: Button left, Title + Description right */}
-        <div className="project-section-heading project-section-heading--reverse flex justify-between items-start mb-6">
+        <div className="project-section-heading project-section-heading--reverse flex justify-between items-end gap-6 mb-6">
           {/* Left: Button */}
           <a href="/visualization">
-            <button className={`flex items-center gap-2 mt-16 border border-white text-black text-[16px] font-bold font-inter bg-white px-5 py-2.5 hover:bg-white hover:text-black transition-colors duration-200 ${visible6 ? "animate-fadeLeft" : "opacity-0"}`}>
+            <button className={`flex items-center gap-2 border border-white text-black text-[16px] font-bold font-inter bg-white px-5 py-2.5 hover:bg-white hover:text-black transition-colors duration-200 ${visible6 ? "animate-fadeLeft" : "opacity-0"}`}>
               View All Projects <BiSolidRightArrow className="text-[15px]" />
             </button>
           </a>
@@ -343,7 +343,7 @@ export default function OurServices() {
             <h2 className="text-white text-[28px] font-medium font-inter mb-6">
               3D visualization
             </h2>
-            <p className="text-[#B7B7B7] text-[16px] font-inter leading-relaxed mb-6">
+            <p className="text-[#B7B7B7] text-[16px] font-inter leading-relaxed">
               Bringing architectural concepts to life through realistic 3D renders<br />
               that showcase design, materials, lighting, and spatial details.
             </p>

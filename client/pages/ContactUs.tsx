@@ -242,8 +242,8 @@ export default function ContactUs() {
                 </p>
 
                 <p className="text-[#B7B7B7] text-[16px] font-inter leading-relaxed">
-                  First floor, bhagyalakshmi complex,<br />
-                  opposite Ramesh bhavan, Keshwapur,<br />
+                  First Floor, Bhagyalakshmi Complex,<br />
+                  opposite Ramesh Bhavan, Keshwapur,<br />
                   Hubballi, Karnataka 580023
                 </p>
               </div>

@@ -4,8 +4,8 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/services", label: "Our Projects" },
   { href: "/about-us", label: "About Us" },
+  { href: "/services", label: "Our Projects" },
   { href: "/contact-us", label: "Contact Us" },
 ];
 

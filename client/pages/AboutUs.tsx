@@ -51,7 +51,7 @@ export default function AboutUs() {
             <div className="flex-1 pr-10 border-r border-[#5C5C5C]">
               <h3 className="text-[22px] font-medium font-inetr text-[#B7B7B7] mb-4">Who We Are</h3>
               <p className="text-[16px] text-white font-inter leading-relaxed">
-                At Shreenda, we create spaces that balance visual refinement with meaningful experience,
+                We create spaces that balance visual refinement with meaningful experience,
                 focusing on designs that feel both purposeful and enduring.
               </p>
             </div>
