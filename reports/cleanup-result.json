@@ -1,0 +1,19 @@
+{
+  "removedImages": 121,
+  "removedSourceFiles": 47,
+  "publicBefore": 1223338683,
+  "publicAfter": 80334358,
+  "distBefore": 1223915021,
+  "distAfter": 80871708,
+  "totalBytesSaved": 2286194424,
+  "missingImageReferences": [],
+  "unusedCode": [],
+  "remainingUnreferencedImages": [
+    {
+      "path": "public/favicon.ico",
+      "bytes": 9544,
+      "references": []
+    }
+  ],
+  "remainingUnreachableFiles": []
+}

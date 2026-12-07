@@ -1,0 +1,2487 @@
+{
+  "generatedAt": "2026-12-05T10:48:51.385Z",
+  "method": "Static import reachability from application, server, tests, deployment functions and config entry points; literal public asset paths in reachable files and CSS. Unreferenced files are cleanup candidates, not guaranteed safe to delete. Computed asset paths, external hotlinks, source archives and convention-based assets require review. CLI/config tools can be needed without source imports. Folder sizes are logical file sizes, excluding symlinks.",
+  "summary": {
+    "totalImages": 213,
+    "totalImageBytes": 1223338491,
+    "referencedImages": 94,
+    "referencedImageBytes": 81920007,
+    "unreferencedImages": 119,
+    "unreferencedImageBytes": 1141418484,
+    "unreachableSourceFiles": 47
+  },
+  "directories": [
+    {
+      "directory": "public",
+      "files": 215,
+      "bytes": 1223338683
+    },
+    {
+      "directory": "dist",
+      "files": 220,
+      "bytes": 1223915021
+    },
+    {
+      "directory": "node_modules",
+      "files": 31319,
+      "bytes": 525358691
+    },
+    {
+      "directory": ".git",
+      "files": 654,
+      "bytes": 1023557779
+    },
+    {
+      "directory": "client",
+      "files": 71,
+      "bytes": 317198
+    },
+    {
+      "directory": "server",
+      "files": 5,
+      "bytes": 7520
+    },
+    {
+      "directory": "shared",
+      "files": 2,
+      "bytes": 907
+    },
+    {
+      "directory": "netlify",
+      "files": 1,
+      "bytes": 145
+    }
+  ],
+  "largestFiles": [
+    {
+      "path": "public/portrait1.jpg",
+      "bytes": 40531450
+    },
+    {
+      "path": "dist/spa/portrait1.jpg",
+      "bytes": 40531450
+    },
+    {
+      "path": "public/InteriorProject17.JPG",
+      "bytes": 32875534
+    },
+    {
+      "path": "dist/spa/InteriorProject17.JPG",
+      "bytes": 32875534
+    },
+    {
+      "path": "public/design5.jpg",
+      "bytes": 29421735
+    },
+    {
+      "path": "dist/spa/design5.jpg",
+      "bytes": 29421735
+    },
+    {
+      "path": "public/InteriorProject19.jpg",
+      "bytes": 27145207
+    },
+    {
+      "path": "dist/spa/InteriorProject19.jpg",
+      "bytes": 27145207
+    },
+    {
+      "path": "public/InteriorProject18.jpg",
+      "bytes": 25456995
+    },
+    {
+      "path": "dist/spa/InteriorProject18.jpg",
+      "bytes": 25456995
+    },
+    {
+      "path": "public/InteriorProject13.jpg",
+      "bytes": 21810316
+    },
+    {
+      "path": "dist/spa/InteriorProject13.jpg",
+      "bytes": 21810316
+    },
+    {
+      "path": "public/portrait2.jpg",
+      "bytes": 21102951
+    },
+    {
+      "path": "dist/spa/portrait2.jpg",
+      "bytes": 21102951
+    },
+    {
+      "path": "public/VisualizationProject3.png",
+      "bytes": 20760327
+    },
+    {
+      "path": "dist/spa/VisualizationProject3.png",
+      "bytes": 20760327
+    },
+    {
+      "path": "public/viz-bg1.jpg",
+      "bytes": 20534111
+    },
+    {
+      "path": "dist/spa/viz-bg1.jpg",
+      "bytes": 20534111
+    },
+    {
+      "path": "public/portrait3.jpg",
+      "bytes": 19477637
+    },
+    {
+      "path": "dist/spa/portrait3.jpg",
+      "bytes": 19477637
+    },
+    {
+      "path": "public/InteriorProject12.png",
+      "bytes": 19297495
+    },
+    {
+      "path": "dist/spa/InteriorProject12.png",
+      "bytes": 19297495
+    },
+    {
+      "path": "public/CommercialProject4.png",
+      "bytes": 18744332
+    },
+    {
+      "path": "dist/spa/CommercialProject4.png",
+      "bytes": 18744332
+    },
+    {
+      "path": "public/CommercialProject5.png",
+      "bytes": 17990185
+    }
+  ],
+  "unusedImages": [
+    {
+      "path": "public/portrait1.jpg",
+      "bytes": 40531450,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject17.JPG",
+      "bytes": 32875534,
+      "references": []
+    },
+    {
+      "path": "public/design5.jpg",
+      "bytes": 29421735,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject19.jpg",
+      "bytes": 27145207,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject18.jpg",
+      "bytes": 25456995,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject13.jpg",
+      "bytes": 21810316,
+      "references": []
+    },
+    {
+      "path": "public/portrait2.jpg",
+      "bytes": 21102951,
+      "references": []
+    },
+    {
+      "path": "public/VisualizationProject3.png",
+      "bytes": 20760327,
+      "references": []
+    },
+    {
+      "path": "public/viz-bg1.jpg",
+      "bytes": 20534111,
+      "references": []
+    },
+    {
+      "path": "public/portrait3.jpg",
+      "bytes": 19477637,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject12.png",
+      "bytes": 19297495,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject4.png",
+      "bytes": 18744332,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject5.png",
+      "bytes": 17990185,
+      "references": []
+    },
+    {
+      "path": "public/VisualizationProject4.png",
+      "bytes": 17486769,
+      "references": []
+    },
+    {
+      "path": "public/Elevation-bg.png",
+      "bytes": 17423170,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject3.png",
+      "bytes": 16481732,
+      "references": []
+    },
+    {
+      "path": "public/VisualizationProject2.png",
+      "bytes": 16048759,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject10.png",
+      "bytes": 15839792,
+      "references": []
+    },
+    {
+      "path": "public/Interior2.png",
+      "bytes": 15803182,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject9.png",
+      "bytes": 15803182,
+      "references": []
+    },
+    {
+      "path": "public/design3.png",
+      "bytes": 15220818,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject11.png",
+      "bytes": 15220818,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject2.png",
+      "bytes": 15208693,
+      "references": []
+    },
+    {
+      "path": "public/do7.jpg",
+      "bytes": 14697417,
+      "references": []
+    },
+    {
+      "path": "public/do2.jpg",
+      "bytes": 13677816,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject8.png",
+      "bytes": 13646010,
+      "references": []
+    },
+    {
+      "path": "public/services-bg.jpg",
+      "bytes": 13431453,
+      "references": []
+    },
+    {
+      "path": "public/VisualizationProject1.png",
+      "bytes": 13353928,
+      "references": []
+    },
+    {
+      "path": "public/Commercial3.png",
+      "bytes": 13332037,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject2.png",
+      "bytes": 13332037,
+      "references": []
+    },
+    {
+      "path": "public/Visualization-bg.png",
+      "bytes": 13101244,
+      "references": []
+    },
+    {
+      "path": "public/design2.png",
+      "bytes": 12782942,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject6.png",
+      "bytes": 12782942,
+      "references": []
+    },
+    {
+      "path": "public/Residential4.png",
+      "bytes": 12782942,
+      "references": []
+    },
+    {
+      "path": "public/Interior3.png",
+      "bytes": 12602094,
+      "references": []
+    },
+    {
+      "path": "public/crafted.png",
+      "bytes": 12510707,
+      "references": []
+    },
+    {
+      "path": "public/Elevation1.png",
+      "bytes": 11798177,
+      "references": []
+    },
+    {
+      "path": "public/Interior5.png",
+      "bytes": 11750920,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject2.png",
+      "bytes": 11405622,
+      "references": []
+    },
+    {
+      "path": "public/work2.jpg",
+      "bytes": 10924457,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject5.png",
+      "bytes": 10450953,
+      "references": []
+    },
+    {
+      "path": "public/Residential3.png",
+      "bytes": 10450953,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject5.png",
+      "bytes": 10450953,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject3.png",
+      "bytes": 10380626,
+      "references": []
+    },
+    {
+      "path": "public/Residential-bg.png",
+      "bytes": 10162439,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject8.png",
+      "bytes": 10037948,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject3.png",
+      "bytes": 9933155,
+      "references": []
+    },
+    {
+      "path": "public/Residential2.png",
+      "bytes": 9933155,
+      "references": []
+    },
+    {
+      "path": "public/work3.jpg",
+      "bytes": 9928571,
+      "references": []
+    },
+    {
+      "path": "public/Elevation3.png",
+      "bytes": 9734136,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject7.png",
+      "bytes": 9734136,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject8.png",
+      "bytes": 9729083,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject8.png",
+      "bytes": 9729083,
+      "references": []
+    },
+    {
+      "path": "public/Elevation4.png",
+      "bytes": 9589816,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject5.png",
+      "bytes": 9396926,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject6.png",
+      "bytes": 9298271,
+      "references": []
+    },
+    {
+      "path": "public/Interior1.png",
+      "bytes": 8926814,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject1.png",
+      "bytes": 8926814,
+      "references": []
+    },
+    {
+      "path": "public/do5.jpg",
+      "bytes": 8907942,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject3.png",
+      "bytes": 8614749,
+      "references": []
+    },
+    {
+      "path": "public/Interior6.png",
+      "bytes": 8594029,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject4.png",
+      "bytes": 8404248,
+      "references": []
+    },
+    {
+      "path": "public/Residential5.png",
+      "bytes": 8404248,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject4.png",
+      "bytes": 8404248,
+      "references": []
+    },
+    {
+      "path": "public/viz2.jpg",
+      "bytes": 8398822,
+      "references": []
+    },
+    {
+      "path": "public/Residential-bg2.jpg",
+      "bytes": 8218524,
+      "references": []
+    },
+    {
+      "path": "public/Residential1.png",
+      "bytes": 7705397,
+      "references": []
+    },
+    {
+      "path": "public/work4.jpg",
+      "bytes": 7510112,
+      "references": []
+    },
+    {
+      "path": "public/do6.png",
+      "bytes": 7402839,
+      "references": []
+    },
+    {
+      "path": "public/viz3.png",
+      "bytes": 7402839,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject7.png",
+      "bytes": 7370560,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject1.png",
+      "bytes": 7296713,
+      "references": []
+    },
+    {
+      "path": "public/Commercial2.png",
+      "bytes": 7268517,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject1.png",
+      "bytes": 7268517,
+      "references": []
+    },
+    {
+      "path": "public/Commercial-bg.png",
+      "bytes": 7212897,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject1.png",
+      "bytes": 7175994,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject10.png",
+      "bytes": 6696079,
+      "references": []
+    },
+    {
+      "path": "public/viz1.jpg",
+      "bytes": 6575298,
+      "references": []
+    },
+    {
+      "path": "public/shreenda-bg.jpg",
+      "bytes": 6523284,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject9.png",
+      "bytes": 6448346,
+      "references": []
+    },
+    {
+      "path": "public/Commercial1.png",
+      "bytes": 6346453,
+      "references": []
+    },
+    {
+      "path": "public/CommercialProject6.png",
+      "bytes": 6346453,
+      "references": []
+    },
+    {
+      "path": "public/Contact-bg.jpg",
+      "bytes": 6225205,
+      "references": []
+    },
+    {
+      "path": "public/Elevation2.png",
+      "bytes": 6211752,
+      "references": []
+    },
+    {
+      "path": "public/ElevationProject2.png",
+      "bytes": 6211752,
+      "references": []
+    },
+    {
+      "path": "public/ResidentialProject6.png",
+      "bytes": 6211752,
+      "references": []
+    },
+    {
+      "path": "public/do-bg2.jpg",
+      "bytes": 5146209,
+      "references": []
+    },
+    {
+      "path": "public/work5.jpg",
+      "bytes": 4971951,
+      "references": []
+    },
+    {
+      "path": "public/viz4.jpg",
+      "bytes": 4699554,
+      "references": []
+    },
+    {
+      "path": "public/do-bg1.jpg",
+      "bytes": 4581374,
+      "references": []
+    },
+    {
+      "path": "public/do1.jpg",
+      "bytes": 4581374,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject7.png",
+      "bytes": 4404894,
+      "references": []
+    },
+    {
+      "path": "public/Residential-bg1.jpg",
+      "bytes": 4302290,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject4.png",
+      "bytes": 4185778,
+      "references": []
+    },
+    {
+      "path": "public/Interior4.png",
+      "bytes": 3306632,
+      "references": []
+    },
+    {
+      "path": "public/Interior-bg.png",
+      "bytes": 2982596,
+      "references": []
+    },
+    {
+      "path": "public/work1.jpg",
+      "bytes": 2253708,
+      "references": []
+    },
+    {
+      "path": "public/design4.jpg",
+      "bytes": 2105821,
+      "references": []
+    },
+    {
+      "path": "public/portrait4.jpg",
+      "bytes": 1990908,
+      "references": []
+    },
+    {
+      "path": "public/design1.jpg",
+      "bytes": 1944716,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject14.jpg",
+      "bytes": 1640125,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject16.jpg",
+      "bytes": 1610633,
+      "references": []
+    },
+    {
+      "path": "public/do-bg.png",
+      "bytes": 1523393,
+      "references": []
+    },
+    {
+      "path": "public/InteriorProject15.jpg",
+      "bytes": 1506720,
+      "references": []
+    },
+    {
+      "path": "public/contact-bg1.jpg",
+      "bytes": 1309299,
+      "references": []
+    },
+    {
+      "path": "public/about-bg.jpg",
+      "bytes": 897787,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject5.jpg",
+      "bytes": 760466,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject7.jpg",
+      "bytes": 657922,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ResidentialProject6.jpg",
+      "bytes": 597914,
+      "references": []
+    },
+    {
+      "path": "public/optimized/Residential-bg1.jpg",
+      "bytes": 586410,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject8.jpg",
+      "bytes": 568321,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject6.jpg",
+      "bytes": 506373,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject1.jpg",
+      "bytes": 486686,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject4.jpg",
+      "bytes": 416121,
+      "references": []
+    },
+    {
+      "path": "public/optimized/do1.jpg",
+      "bytes": 411013,
+      "references": []
+    },
+    {
+      "path": "public/optimized/ElevationProject3.jpg",
+      "bytes": 384492,
+      "references": []
+    },
+    {
+      "path": "public/do3.png",
+      "bytes": 334871,
+      "references": []
+    },
+    {
+      "path": "public/favicon.ico",
+      "bytes": 9544,
+      "references": []
+    },
+    {
+      "path": "public/placeholder.svg",
+      "bytes": 3253,
+      "references": []
+    }
+  ],
+  "usedImages": [
+    {
+      "path": "public/about-us.jpg",
+      "bytes": 9089590,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/Choose-bg.jpg",
+      "bytes": 1356976,
+      "references": [
+        "client/global.css",
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/Commercial4.png",
+      "bytes": 6448346,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/do4.jpg",
+      "bytes": 4748811,
+      "references": [
+        "client/global.css",
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/do8.jpg",
+      "bytes": 4632471,
+      "references": [
+        "client/global.css",
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/do9.jpg",
+      "bytes": 5047910,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/hero-bg.jpg",
+      "bytes": 6534943,
+      "references": [
+        "client/global.css"
+      ]
+    },
+    {
+      "path": "public/logo.png",
+      "bytes": 158816,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/components/SiteNavigation.tsx",
+        "client/components/Footer.tsx",
+        "index.html"
+      ]
+    },
+    {
+      "path": "public/optimized/about-bg.jpg",
+      "bytes": 151405,
+      "references": [
+        "client/pages/AboutUs.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/about-us.jpg",
+      "bytes": 473119,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Commercial1.jpg",
+      "bytes": 240525,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Commercial2.jpg",
+      "bytes": 267268,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Commercial3.jpg",
+      "bytes": 1029938,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Commercial4.jpg",
+      "bytes": 280126,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject1.jpg",
+      "bytes": 267268,
+      "references": [
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject10.jpg",
+      "bytes": 286513,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject2.jpg",
+      "bytes": 1029938,
+      "references": [
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject3.jpg",
+      "bytes": 621375,
+      "references": [
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject4.jpg",
+      "bytes": 508613,
+      "references": [
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject5.jpg",
+      "bytes": 317347,
+      "references": [
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject6.jpg",
+      "bytes": 240525,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject7.jpg",
+      "bytes": 319724,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject8.jpg",
+      "bytes": 354329,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/CommercialProject9.jpg",
+      "bytes": 280126,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/contact-bg1.jpg",
+      "bytes": 224799,
+      "references": [
+        "client/pages/ContactUs.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/crafted.jpg",
+      "bytes": 491293,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/do-bg2.jpg",
+      "bytes": 770029,
+      "references": [
+        "client/pages/AboutUs.tsx",
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Elevation1.jpg",
+      "bytes": 554755,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Elevation2.jpg",
+      "bytes": 597914,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Elevation3.jpg",
+      "bytes": 657922,
+      "references": [
+        "client/pages/OurServices.tsx",
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Elevation4.jpg",
+      "bytes": 442716,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ElevationProject2.jpg",
+      "bytes": 597914,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/hero-bg.jpg",
+      "bytes": 286906,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior-bg.jpg",
+      "bytes": 177213,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior1.jpg",
+      "bytes": 351195,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior2.jpg",
+      "bytes": 330685,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior3.jpg",
+      "bytes": 395194,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior4.jpg",
+      "bytes": 257378,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior5.jpg",
+      "bytes": 268272,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Interior6.jpg",
+      "bytes": 469122,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject10.jpg",
+      "bytes": 432123,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject11.jpg",
+      "bytes": 387462,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject12.jpg",
+      "bytes": 537607,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject13.jpg",
+      "bytes": 325127,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject14.jpg",
+      "bytes": 238468,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject15.jpg",
+      "bytes": 260951,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject16.jpg",
+      "bytes": 280076,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject17.jpg",
+      "bytes": 419921,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject18.jpg",
+      "bytes": 543323,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject19.jpg",
+      "bytes": 301534,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject4.jpg",
+      "bytes": 241428,
+      "references": [
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/InteriorProject9.jpg",
+      "bytes": 330685,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Interior.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Residential-bg2.jpg",
+      "bytes": 418001,
+      "references": [
+        "client/pages/Commercial.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Residential1.jpg",
+      "bytes": 467733,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Residential2.jpg",
+      "bytes": 384492,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Residential3.jpg",
+      "bytes": 760466,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Residential4.jpg",
+      "bytes": 506373,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/Residential5.jpg",
+      "bytes": 416121,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject1.jpg",
+      "bytes": 461017,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject2.jpg",
+      "bytes": 676166,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject3.jpg",
+      "bytes": 365229,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject4.jpg",
+      "bytes": 416121,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject5.jpg",
+      "bytes": 760466,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject7.jpg",
+      "bytes": 769732,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/ResidentialProject8.jpg",
+      "bytes": 568321,
+      "references": [
+        "client/components/ProjectGalleryPage.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/services-bg.jpg",
+      "bytes": 642137,
+      "references": [
+        "client/pages/OurServices.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/VisualizationProject1.jpg",
+      "bytes": 330166,
+      "references": [
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/VisualizationProject2.jpg",
+      "bytes": 467956,
+      "references": [
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/VisualizationProject3.jpg",
+      "bytes": 590094,
+      "references": [
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/VisualizationProject4.jpg",
+      "bytes": 480420,
+      "references": [
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/viz-bg1.jpg",
+      "bytes": 386865,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/viz1.jpg",
+      "bytes": 577231,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx",
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/viz2.jpg",
+      "bytes": 703081,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx",
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/viz3.jpg",
+      "bytes": 630067,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx",
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/viz4.jpg",
+      "bytes": 473596,
+      "references": [
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx",
+        "client/pages/Visualization.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/work1.jpg",
+      "bytes": 410494,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/work2.jpg",
+      "bytes": 531024,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/work4.jpg",
+      "bytes": 247724,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/optimized/work5.jpg",
+      "bytes": 467190,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/quote.png",
+      "bytes": 18770,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/quote1.png",
+      "bytes": 18719,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/ResidentialProject7.png",
+      "bytes": 8853066,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/design1.jpg",
+      "bytes": 345415,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/design2.jpg",
+      "bytes": 746757,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/design3.jpg",
+      "bytes": 571951,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/design4.jpg",
+      "bytes": 459406,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/portrait1.jpg",
+      "bytes": 274510,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/portrait2.jpg",
+      "bytes": 304817,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/portrait3.jpg",
+      "bytes": 289180,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/timeless/portrait4.jpg",
+      "bytes": 198179,
+      "references": [
+        "client/pages/Index.tsx"
+      ]
+    },
+    {
+      "path": "public/value1.png",
+      "bytes": 14087,
+      "references": [
+        "client/pages/AboutUs.tsx"
+      ]
+    },
+    {
+      "path": "public/value2.png",
+      "bytes": 14339,
+      "references": [
+        "client/pages/AboutUs.tsx"
+      ]
+    },
+    {
+      "path": "public/value3.png",
+      "bytes": 23707,
+      "references": [
+        "client/pages/AboutUs.tsx"
+      ]
+    },
+    {
+      "path": "public/value4.png",
+      "bytes": 20807,
+      "references": [
+        "client/pages/AboutUs.tsx"
+      ]
+    }
+  ],
+  "duplicateImages": [
+    {
+      "bytesEach": 6346453,
+      "files": [
+        "public/Commercial1.png",
+        "public/CommercialProject6.png"
+      ]
+    },
+    {
+      "bytesEach": 7268517,
+      "files": [
+        "public/Commercial2.png",
+        "public/CommercialProject1.png"
+      ]
+    },
+    {
+      "bytesEach": 13332037,
+      "files": [
+        "public/Commercial3.png",
+        "public/CommercialProject2.png"
+      ]
+    },
+    {
+      "bytesEach": 6448346,
+      "files": [
+        "public/Commercial4.png",
+        "public/CommercialProject9.png"
+      ]
+    },
+    {
+      "bytesEach": 12782942,
+      "files": [
+        "public/design2.png",
+        "public/ElevationProject6.png",
+        "public/Residential4.png"
+      ]
+    },
+    {
+      "bytesEach": 15220818,
+      "files": [
+        "public/design3.png",
+        "public/InteriorProject11.png"
+      ]
+    },
+    {
+      "bytesEach": 4581374,
+      "files": [
+        "public/do-bg1.jpg",
+        "public/do1.jpg"
+      ]
+    },
+    {
+      "bytesEach": 7402839,
+      "files": [
+        "public/do6.png",
+        "public/viz3.png"
+      ]
+    },
+    {
+      "bytesEach": 6211752,
+      "files": [
+        "public/Elevation2.png",
+        "public/ElevationProject2.png",
+        "public/ResidentialProject6.png"
+      ]
+    },
+    {
+      "bytesEach": 9734136,
+      "files": [
+        "public/Elevation3.png",
+        "public/ElevationProject7.png"
+      ]
+    },
+    {
+      "bytesEach": 9933155,
+      "files": [
+        "public/ElevationProject3.png",
+        "public/Residential2.png"
+      ]
+    },
+    {
+      "bytesEach": 8404248,
+      "files": [
+        "public/ElevationProject4.png",
+        "public/Residential5.png",
+        "public/ResidentialProject4.png"
+      ]
+    },
+    {
+      "bytesEach": 10450953,
+      "files": [
+        "public/ElevationProject5.png",
+        "public/Residential3.png",
+        "public/ResidentialProject5.png"
+      ]
+    },
+    {
+      "bytesEach": 9729083,
+      "files": [
+        "public/ElevationProject8.png",
+        "public/ResidentialProject8.png"
+      ]
+    },
+    {
+      "bytesEach": 8926814,
+      "files": [
+        "public/Interior1.png",
+        "public/InteriorProject1.png"
+      ]
+    },
+    {
+      "bytesEach": 15803182,
+      "files": [
+        "public/Interior2.png",
+        "public/InteriorProject9.png"
+      ]
+    },
+    {
+      "bytesEach": 240525,
+      "files": [
+        "public/optimized/Commercial1.jpg",
+        "public/optimized/CommercialProject6.jpg"
+      ]
+    },
+    {
+      "bytesEach": 267268,
+      "files": [
+        "public/optimized/Commercial2.jpg",
+        "public/optimized/CommercialProject1.jpg"
+      ]
+    },
+    {
+      "bytesEach": 1029938,
+      "files": [
+        "public/optimized/Commercial3.jpg",
+        "public/optimized/CommercialProject2.jpg"
+      ]
+    },
+    {
+      "bytesEach": 280126,
+      "files": [
+        "public/optimized/Commercial4.jpg",
+        "public/optimized/CommercialProject9.jpg"
+      ]
+    },
+    {
+      "bytesEach": 597914,
+      "files": [
+        "public/optimized/Elevation2.jpg",
+        "public/optimized/ElevationProject2.jpg",
+        "public/optimized/ResidentialProject6.jpg"
+      ]
+    },
+    {
+      "bytesEach": 657922,
+      "files": [
+        "public/optimized/Elevation3.jpg",
+        "public/optimized/ElevationProject7.jpg"
+      ]
+    },
+    {
+      "bytesEach": 384492,
+      "files": [
+        "public/optimized/ElevationProject3.jpg",
+        "public/optimized/Residential2.jpg"
+      ]
+    },
+    {
+      "bytesEach": 416121,
+      "files": [
+        "public/optimized/ElevationProject4.jpg",
+        "public/optimized/Residential5.jpg",
+        "public/optimized/ResidentialProject4.jpg"
+      ]
+    },
+    {
+      "bytesEach": 760466,
+      "files": [
+        "public/optimized/ElevationProject5.jpg",
+        "public/optimized/Residential3.jpg",
+        "public/optimized/ResidentialProject5.jpg"
+      ]
+    },
+    {
+      "bytesEach": 506373,
+      "files": [
+        "public/optimized/ElevationProject6.jpg",
+        "public/optimized/Residential4.jpg"
+      ]
+    },
+    {
+      "bytesEach": 568321,
+      "files": [
+        "public/optimized/ElevationProject8.jpg",
+        "public/optimized/ResidentialProject8.jpg"
+      ]
+    },
+    {
+      "bytesEach": 330685,
+      "files": [
+        "public/optimized/Interior2.jpg",
+        "public/optimized/InteriorProject9.jpg"
+      ]
+    }
+  ],
+  "unreachableSourceFiles": [
+    {
+      "path": "client/components/ProjectReferenceGallery.tsx",
+      "bytes": 680
+    },
+    {
+      "path": "client/components/ui/accordion.tsx",
+      "bytes": 2046
+    },
+    {
+      "path": "client/components/ui/alert-dialog.tsx",
+      "bytes": 4588
+    },
+    {
+      "path": "client/components/ui/alert.tsx",
+      "bytes": 1655
+    },
+    {
+      "path": "client/components/ui/aspect-ratio.tsx",
+      "bytes": 148
+    },
+    {
+      "path": "client/components/ui/avatar.tsx",
+      "bytes": 1465
+    },
+    {
+      "path": "client/components/ui/badge.tsx",
+      "bytes": 1176
+    },
+    {
+      "path": "client/components/ui/breadcrumb.tsx",
+      "bytes": 2840
+    },
+    {
+      "path": "client/components/ui/button.tsx",
+      "bytes": 1975
+    },
+    {
+      "path": "client/components/ui/calendar.tsx",
+      "bytes": 2750
+    },
+    {
+      "path": "client/components/ui/card.tsx",
+      "bytes": 1993
+    },
+    {
+      "path": "client/components/ui/carousel.tsx",
+      "bytes": 6549
+    },
+    {
+      "path": "client/components/ui/chart.tsx",
+      "bytes": 10913
+    },
+    {
+      "path": "client/components/ui/checkbox.tsx",
+      "bytes": 1092
+    },
+    {
+      "path": "client/components/ui/collapsible.tsx",
+      "bytes": 329
+    },
+    {
+      "path": "client/components/ui/command.tsx",
+      "bytes": 5063
+    },
+    {
+      "path": "client/components/ui/context-menu.tsx",
+      "bytes": 7485
+    },
+    {
+      "path": "client/components/ui/dialog.tsx",
+      "bytes": 3981
+    },
+    {
+      "path": "client/components/ui/drawer.tsx",
+      "bytes": 3146
+    },
+    {
+      "path": "client/components/ui/dropdown-menu.tsx",
+      "bytes": 7533
+    },
+    {
+      "path": "client/components/ui/form.tsx",
+      "bytes": 4316
+    },
+    {
+      "path": "client/components/ui/hover-card.tsx",
+      "bytes": 1220
+    },
+    {
+      "path": "client/components/ui/input-otp.tsx",
+      "bytes": 2241
+    },
+    {
+      "path": "client/components/ui/input.tsx",
+      "bytes": 821
+    },
+    {
+      "path": "client/components/ui/label.tsx",
+      "bytes": 743
+    },
+    {
+      "path": "client/components/ui/menubar.tsx",
+      "bytes": 8256
+    },
+    {
+      "path": "client/components/ui/navigation-menu.tsx",
+      "bytes": 5201
+    },
+    {
+      "path": "client/components/ui/pagination.tsx",
+      "bytes": 2890
+    },
+    {
+      "path": "client/components/ui/progress.tsx",
+      "bytes": 810
+    },
+    {
+      "path": "client/components/ui/radio-group.tsx",
+      "bytes": 1521
+    },
+    {
+      "path": "client/components/ui/resizable.tsx",
+      "bytes": 1762
+    },
+    {
+      "path": "client/components/ui/scroll-area.tsx",
+      "bytes": 1697
+    },
+    {
+      "path": "client/components/ui/select.tsx",
+      "bytes": 5801
+    },
+    {
+      "path": "client/components/ui/separator.tsx",
+      "bytes": 794
+    },
+    {
+      "path": "client/components/ui/sheet.tsx",
+      "bytes": 4437
+    },
+    {
+      "path": "client/components/ui/sidebar.tsx",
+      "bytes": 24371
+    },
+    {
+      "path": "client/components/ui/skeleton.tsx",
+      "bytes": 279
+    },
+    {
+      "path": "client/components/ui/slider.tsx",
+      "bytes": 1110
+    },
+    {
+      "path": "client/components/ui/switch.tsx",
+      "bytes": 1174
+    },
+    {
+      "path": "client/components/ui/table.tsx",
+      "bytes": 2904
+    },
+    {
+      "path": "client/components/ui/tabs.tsx",
+      "bytes": 1950
+    },
+    {
+      "path": "client/components/ui/textarea.tsx",
+      "bytes": 801
+    },
+    {
+      "path": "client/components/ui/toggle-group.tsx",
+      "bytes": 1812
+    },
+    {
+      "path": "client/components/ui/toggle.tsx",
+      "bytes": 1487
+    },
+    {
+      "path": "client/components/ui/use-toast.ts",
+      "bytes": 85
+    },
+    {
+      "path": "client/hooks/use-mobile.tsx",
+      "bytes": 606
+    },
+    {
+      "path": "shared/api.ts",
+      "bytes": 290
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "dotenv",
+      "reachableReferences": [
+        "server/index.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "express",
+      "reachableReferences": [
+        "server/index.ts",
+        "server/node-build.ts",
+        "server/routes/contact.ts",
+        "server/routes/demo.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "nodemailer",
+      "reachableReferences": [
+        "server/routes/contact.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "react-icons",
+      "reachableReferences": [
+        "client/components/Footer.tsx",
+        "client/pages/ContactUs.tsx",
+        "client/pages/Index.tsx",
+        "client/pages/OurServices.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "zod",
+      "reachableReferences": [
+        "shared/contact.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@hookform/resolvers",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@radix-ui/react-accordion",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/accordion.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-alert-dialog",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/alert-dialog.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-aspect-ratio",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/aspect-ratio.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-avatar",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/avatar.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-checkbox",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/checkbox.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-collapsible",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/collapsible.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-context-menu",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/context-menu.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/command.tsx",
+        "client/components/ui/dialog.tsx",
+        "client/components/ui/sheet.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-dropdown-menu",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/dropdown-menu.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-hover-card",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/hover-card.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-label",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/form.tsx",
+        "client/components/ui/label.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-menubar",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/menubar.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-navigation-menu",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/navigation-menu.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-popover",
+      "reachableReferences": [
+        "client/components/ui/popover.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@radix-ui/react-progress",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/progress.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-radio-group",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/radio-group.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-scroll-area",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/scroll-area.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-select",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/select.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-separator",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/separator.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-slider",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/slider.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/breadcrumb.tsx",
+        "client/components/ui/button.tsx",
+        "client/components/ui/form.tsx",
+        "client/components/ui/sidebar.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-switch",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/switch.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-tabs",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/tabs.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-toast",
+      "reachableReferences": [
+        "client/components/ui/toast.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@radix-ui/react-toggle",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/toggle.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-toggle-group",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/toggle-group.tsx"
+      ]
+    },
+    {
+      "name": "@radix-ui/react-tooltip",
+      "reachableReferences": [
+        "client/components/ui/tooltip.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@react-three/drei",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@react-three/fiber",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@swc/core",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@tailwindcss/typography",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@tanstack/react-query",
+      "reachableReferences": [
+        "client/App.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/cors",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/express",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/node",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/nodemailer",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/react",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/react-dom",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@types/three",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "reachableReferences": [
+        "vite.config.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "autoprefixer",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "class-variance-authority",
+      "reachableReferences": [
+        "client/components/ui/toast.tsx"
+      ],
+      "unreachableReferences": [
+        "client/components/ui/alert.tsx",
+        "client/components/ui/badge.tsx",
+        "client/components/ui/button.tsx",
+        "client/components/ui/label.tsx",
+        "client/components/ui/navigation-menu.tsx",
+        "client/components/ui/sheet.tsx",
+        "client/components/ui/sidebar.tsx",
+        "client/components/ui/toggle-group.tsx",
+        "client/components/ui/toggle.tsx"
+      ]
+    },
+    {
+      "name": "clsx",
+      "reachableReferences": [
+        "client/lib/utils.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "cmdk",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/command.tsx"
+      ]
+    },
+    {
+      "name": "cors",
+      "reachableReferences": [
+        "server/index.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "date-fns",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "embla-carousel-react",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/carousel.tsx"
+      ]
+    },
+    {
+      "name": "framer-motion",
+      "reachableReferences": [
+        "client/pages/Index.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "globals",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "input-otp",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/input-otp.tsx"
+      ]
+    },
+    {
+      "name": "lucide-react",
+      "reachableReferences": [
+        "client/components/Footer.tsx",
+        "client/components/ui/toast.tsx"
+      ],
+      "unreachableReferences": [
+        "client/components/ui/accordion.tsx",
+        "client/components/ui/breadcrumb.tsx",
+        "client/components/ui/calendar.tsx",
+        "client/components/ui/carousel.tsx",
+        "client/components/ui/checkbox.tsx",
+        "client/components/ui/command.tsx",
+        "client/components/ui/context-menu.tsx",
+        "client/components/ui/dialog.tsx",
+        "client/components/ui/dropdown-menu.tsx",
+        "client/components/ui/input-otp.tsx",
+        "client/components/ui/menubar.tsx",
+        "client/components/ui/navigation-menu.tsx",
+        "client/components/ui/pagination.tsx",
+        "client/components/ui/radio-group.tsx",
+        "client/components/ui/resizable.tsx",
+        "client/components/ui/select.tsx",
+        "client/components/ui/sheet.tsx",
+        "client/components/ui/sidebar.tsx"
+      ]
+    },
+    {
+      "name": "next-themes",
+      "reachableReferences": [
+        "client/components/ui/sonner.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "postcss",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "prettier",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "react",
+      "reachableReferences": [
+        "client/components/SiteNavigation.tsx",
+        "client/components/ui/popover.tsx",
+        "client/components/ui/toast.tsx",
+        "client/components/ui/tooltip.tsx",
+        "client/hooks/use-section-reveal.ts",
+        "client/hooks/use-toast.ts",
+        "client/pages/AboutUs.tsx",
+        "client/pages/ContactUs.tsx",
+        "client/pages/Index.tsx",
+        "client/pages/NotFound.tsx",
+        "client/pages/OurServices.tsx"
+      ],
+      "unreachableReferences": [
+        "client/components/ui/accordion.tsx",
+        "client/components/ui/alert-dialog.tsx",
+        "client/components/ui/alert.tsx",
+        "client/components/ui/avatar.tsx",
+        "client/components/ui/badge.tsx",
+        "client/components/ui/breadcrumb.tsx",
+        "client/components/ui/button.tsx",
+        "client/components/ui/calendar.tsx",
+        "client/components/ui/card.tsx",
+        "client/components/ui/carousel.tsx",
+        "client/components/ui/chart.tsx",
+        "client/components/ui/checkbox.tsx",
+        "client/components/ui/command.tsx",
+        "client/components/ui/context-menu.tsx",
+        "client/components/ui/dialog.tsx",
+        "client/components/ui/drawer.tsx",
+        "client/components/ui/dropdown-menu.tsx",
+        "client/components/ui/form.tsx",
+        "client/components/ui/hover-card.tsx",
+        "client/components/ui/input-otp.tsx",
+        "client/components/ui/input.tsx",
+        "client/components/ui/label.tsx",
+        "client/components/ui/menubar.tsx",
+        "client/components/ui/navigation-menu.tsx",
+        "client/components/ui/pagination.tsx",
+        "client/components/ui/progress.tsx",
+        "client/components/ui/radio-group.tsx",
+        "client/components/ui/scroll-area.tsx",
+        "client/components/ui/select.tsx",
+        "client/components/ui/separator.tsx",
+        "client/components/ui/sheet.tsx",
+        "client/components/ui/sidebar.tsx",
+        "client/components/ui/slider.tsx",
+        "client/components/ui/switch.tsx",
+        "client/components/ui/table.tsx",
+        "client/components/ui/tabs.tsx",
+        "client/components/ui/textarea.tsx",
+        "client/components/ui/toggle-group.tsx",
+        "client/components/ui/toggle.tsx",
+        "client/hooks/use-mobile.tsx"
+      ]
+    },
+    {
+      "name": "react-day-picker",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/calendar.tsx"
+      ]
+    },
+    {
+      "name": "react-dom",
+      "reachableReferences": [
+        "client/App.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "react-hook-form",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/form.tsx"
+      ]
+    },
+    {
+      "name": "react-resizable-panels",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/resizable.tsx"
+      ]
+    },
+    {
+      "name": "react-router-dom",
+      "reachableReferences": [
+        "client/App.tsx",
+        "client/components/SiteNavigation.tsx",
+        "client/pages/NotFound.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "recharts",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/chart.tsx"
+      ]
+    },
+    {
+      "name": "serverless-http",
+      "reachableReferences": [
+        "netlify/functions/api.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "sonner",
+      "reachableReferences": [
+        "client/components/ui/sonner.tsx"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "tailwind-merge",
+      "reachableReferences": [
+        "client/lib/utils.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "tailwindcss",
+      "reachableReferences": [
+        "tailwind.config.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "tailwindcss-animate",
+      "reachableReferences": [
+        "tailwind.config.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "three",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "tsx",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "typescript",
+      "reachableReferences": [],
+      "unreachableReferences": []
+    },
+    {
+      "name": "vaul",
+      "reachableReferences": [],
+      "unreachableReferences": [
+        "client/components/ui/drawer.tsx"
+      ]
+    },
+    {
+      "name": "vite",
+      "reachableReferences": [
+        "vite.config.server.ts",
+        "vite.config.ts"
+      ],
+      "unreachableReferences": []
+    },
+    {
+      "name": "vitest",
+      "reachableReferences": [
+        "client/lib/utils.spec.ts",
+        "server/routes/contact.test.ts"
+      ],
+      "unreachableReferences": []
+    }
+  ],
+  "unusedCodeDiagnostics": [
+    {
+      "path": "client/pages/AboutUs.tsx",
+      "line": 4,
+      "message": "All imports in import declaration are unused."
+    },
+    {
+      "path": "client/pages/Index.tsx",
+      "line": 78,
+      "message": "'groupX' is declared but its value is never read."
+    },
+    {
+      "path": "client/pages/Index.tsx",
+      "line": 273,
+      "message": "'renderGrid' is declared but its value is never read."
+    },
+    {
+      "path": "client/pages/Index.tsx",
+      "line": 475,
+      "message": "'visible4' is declared but its value is never read."
+    },
+    {
+      "path": "client/pages/OurServices.tsx",
+      "line": 4,
+      "message": "All imports in import declaration are unused."
+    },
+    {
+      "path": "client/pages/OurServices.tsx",
+      "line": 71,
+      "message": "'elevationProjects' is declared but its value is never read."
+    },
+    {
+      "path": "client/pages/OurServices.tsx",
+      "line": 98,
+      "message": "'sectionRef5' is declared but its value is never read."
+    },
+    {
+      "path": "client/pages/OurServices.tsx",
+      "line": 98,
+      "message": "'visible5' is declared but its value is never read."
+    },
+    {
+      "path": "server/routes/demo.ts",
+      "line": 7,
+      "message": "'req' is declared but its value is never read."
+    }
+  ]
+}

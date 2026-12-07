@@ -1,39 +1,43 @@
-import { RequestHandler } from "express";
+import type { RequestHandler } from "express";
 import nodemailer from "nodemailer";
+import { contactSchema, type ContactResponse } from "../../shared/contact";
 
-export const contactHandler: RequestHandler = async (req, res) => {
-  const { firstName, lastName, email, phone, message } = req.body;
+export const contactHandler: RequestHandler<unknown, ContactResponse> = async (req, res) => {
+  const parsed = contactSchema.safeParse(req.body);
+  if (!parsed.success) {
+    res.status(400).json({ success: false, message: parsed.error.issues[0].message });
+    return;
+  }
+
+  const emailUser = process.env.EMAIL_USER;
+  const emailPass = process.env.EMAIL_PASS;
+  if (!emailUser || !emailPass) {
+    res.status(503).json({ success: false, message: "We're unable to send messages right now. Please contact us using the phone or email shown on this page." });
+    return;
+  }
+
+  const emailTo = process.env.CONTACT_TO_EMAIL || "abdulrahimanattar65@gmail.com";
+  const { firstName, lastName, email, phone, message } = parsed.data;
+  const text = ["New Shreenda Architects enquiry", `Name: ${[firstName, lastName].filter(Boolean).join(" ")}`, `Email: ${email}`, `Phone: ${phone}`, "", message].join("\n");
+  const transporter = nodemailer.createTransport({
+    service: "gmail",
+    auth: { user: emailUser, pass: emailPass },
+    connectionTimeout: 15000,
+    greetingTimeout: 15000,
+    socketTimeout: 20000,
+  });
 
   try {
-    // 🔥 transporter
-    const transporter = nodemailer.createTransport({
-      service: "gmail",
-      auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
-      },
-    });
-
-    // 🔥 mail options
-    const mailOptions = {
-      from: process.env.EMAIL_USER,
-      to: process.env.EMAIL_USER, // tumhe hi mail aayega
+    const result = await transporter.sendMail({
+      from: { name: "Shreenda Architects", address: emailUser },
+      to: emailTo,
+      replyTo: email,
       subject: "New Contact Form Submission",
-      html: `
-        <h2>New Contact Request</h2>
-        <p><b>Name:</b> ${firstName} ${lastName}</p>
-        <p><b>Email:</b> ${email}</p>
-        <p><b>Phone:</b> ${phone}</p>
-        <p><b>Message:</b> ${message}</p>
-      `,
-    };
-
-    // 🔥 send mail
-    await transporter.sendMail(mailOptions);
-
-    res.status(200).json({ success: true });
-  } catch (error) {
-    console.error("Email error:", error);
-    res.status(500).json({ success: false });
+      text,
+    });
+    if (!result.accepted?.length) throw new Error("Email was not accepted");
+    res.json({ success: true, message: "Thank you! Your enquiry has been submitted.", delivery: { email: true } });
+  } catch {
+    res.status(502).json({ success: false, message: "We couldn't send your enquiry. Please try again or contact us directly.", delivery: { email: false } });
   }
 };

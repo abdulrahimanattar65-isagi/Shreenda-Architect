@@ -4,6 +4,8 @@ import path from "node:path";
 // Server build configuration
 export default defineConfig({
   build: {
+    // Static images belong in dist/spa, which Express serves in production.
+    copyPublicDir: false,
     lib: {
       entry: path.resolve(__dirname, "server/node-build.ts"),
       name: "server",

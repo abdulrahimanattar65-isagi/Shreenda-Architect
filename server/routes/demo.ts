@@ -4,7 +4,7 @@ import { contactHandler } from "./contact";
 const router = Router();
 
 // ✅ direct use (import mat karo)
-router.get("/demo", (req, res) => {
+router.get("/demo", (_req, res) => {
   res.status(200).json({ message: "Hello from Express server" });
 });
 
