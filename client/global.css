@@ -645,11 +645,11 @@
   width: 100px;
   height: 100px;
   padding: 10px;
-  border-color: rgb(255 255 255 / 25%);
-  background: rgb(65 65 65 / 75%);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 8%);
+  border-color: transparent;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
   transition: width 400ms ease, height 400ms ease, border-color 400ms ease, background-color 400ms ease;
 }
 .site-navigation__logo { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -698,7 +698,7 @@
   width: 76px;
   height: 76px;
   border-color: rgb(255 255 255 / 25%);
-  background: rgb(65 65 65 / 75%);
+  background: rgb(255 255 255 / 6%);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 8%);

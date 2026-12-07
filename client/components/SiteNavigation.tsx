@@ -35,11 +35,11 @@ export default function SiteNavigation({ collapsed = false }: { collapsed?: bool
       </a>
 
       <div className="site-navigation__actions">
-        <div className="site-navigation__links">
+        {!compact && <div className="site-navigation__links">
           {links.map(({ href, label }) => (
             <a key={href} href={href} aria-current={isCurrent(href) ? "page" : undefined}>{label}</a>
           ))}
-        </div>
+        </div>}
 
         <Popover open={open} onOpenChange={setOpen}>
           <PopoverTrigger asChild>

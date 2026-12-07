@@ -35,8 +35,9 @@ export default defineConfig({
   },
 
   build: {
-    outDir: "dist/spa",
-  },
+  outDir: "dist/spa",
+  cssMinify: false,
+},
 
   plugins: [react(), contactApiPlugin()],
 
