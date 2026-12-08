@@ -662,7 +662,7 @@ export default function Index() {
           {/* LEFT CONTENT */}
           <div className="home-about__copy mb-64">
             <h2 className="text-[60px] font-inter font-bold mb-8">
-              About Us<span className="md:hidden"> Us</span>
+              About Us
             </h2>
 
             <p className="text-[22px] font-medium font-inter mb-6 max-w-md leading-[1.2]">

@@ -29,7 +29,7 @@ export default function SiteNavigation({ collapsed = false }: { collapsed?: bool
     : pathname === href;
 
   return (
-    <nav aria-label="Main navigation" className="site-navigation font-inter" data-compact={compact} data-home={pathname === "/"}>
+    <nav aria-label="Main navigation" className="site-navigation font-inter" data-compact={compact} data-scrolled={scrolled} data-home={pathname === "/"}>
       <a href="/" aria-label="Shreenda Architects home" className="site-navigation__brand">
         <img src="/logo.png" alt="Shreenda Architects" className="site-navigation__logo" />
       </a>

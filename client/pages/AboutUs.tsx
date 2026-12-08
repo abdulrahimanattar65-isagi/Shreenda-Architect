@@ -246,8 +246,8 @@ export default function AboutUs() {
         </div>
       </section>
 
-      <section ref={sectionRef3} className="bg-black text-white h-[150px] flex items-center justify-center">
-        <p className={`text-[28px] text-[#868686] font-medium font-inter tracking-wide mb-16 ${visible3 ? "animate-slideInTogether" : "opacity-0"}`}>
+      <section ref={sectionRef3} className="about-tagline bg-black text-white min-h-[150px] px-[var(--page-gutter)] flex items-center justify-center">
+        <p className={`text-[28px] text-[#868686] font-medium font-inter tracking-wide ${visible3 ? "animate-slideInTogether" : "opacity-0"}`}>
           Spaces That Feel as Good as They Look
         </p>
       </section>
