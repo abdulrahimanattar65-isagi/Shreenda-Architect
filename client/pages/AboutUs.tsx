@@ -225,7 +225,7 @@ export default function AboutUs() {
                 <img loading="lazy" decoding="async" src="/value4.png" className="w-[90px] h-[90px] object-contain" />
               </div>
               <p className="text-[16px] text-[#B7B7B7] font-inter leading-relaxed text-right">
-                To create spaces that inspire, endure, and elevate <br />
+                To create spaces that inspire, endure, and elevate <br className="hidden md:block" />
                 everyday living through thoughtful and timeless design.
               </p>
               <div className="w-[300px] h-[1px] bg-[#5C5C5C] mt-6 ml-auto" />
@@ -238,7 +238,7 @@ export default function AboutUs() {
                 <img loading="lazy" decoding="async" src="/value1.png" className="w-[90px] h-[90px] object-contain" />
               </div>
               <p className="text-[16px] text-[#B7B7B7] font-inter leading-relaxed text-right">
-                Blending design and practicality to create cohesive and <br />meaningful spaces.
+                Blending design and practicality to create cohesive and <br className="hidden md:block" />meaningful spaces.
               </p>
               <div className="w-[300px] h-[1px] bg-[#5C5C5C] mt-6 ml-auto" />
             </div>

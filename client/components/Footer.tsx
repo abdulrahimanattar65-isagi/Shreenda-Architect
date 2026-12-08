@@ -66,7 +66,7 @@ export default function Footer() {
       </div>
 
       <div className="mt-16 border-t border-[#9A9A9A] pt-4 text-center text-xs text-[#DADADA]">
-        <p>&copy; 2026 Shreenda. All Rights Reserved. Powered by Spitel Pvt Ltd</p>
+        <p>&copy; 2026 Shreenda. All Rights Reserved. Powered by <a href="https://spitel.com" className={linkClass}>Spitel Pvt Ltd</a></p>
       </div>
     </footer>
   );

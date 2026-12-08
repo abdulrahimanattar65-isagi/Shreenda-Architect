@@ -175,7 +175,7 @@ export default function OurServices() {
         </p>
 
         {/* Button */}
-        <div className={`flex justify-start mb-16 md:px-[var(--page-gutter)] ${visible4 ? "animate-slideInTogether" : "opacity-0"}`}>
+        <div className={`flex justify-center mb-16 md:px-[var(--page-gutter)] ${visible4 ? "animate-slideInTogether" : "opacity-0"}`}>
           <a href="/interior">
             <button className="flex items-center gap-2 border border-white text-black text-[16px] bg-white font-bold font-inter px-6 py-2.5 hover:bg-white hover:text-black transition-colors duration-200">
               View All Projects <BiSolidRightArrow className="text-[15px]" />
